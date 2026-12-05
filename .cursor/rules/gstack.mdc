@@ -1,0 +1,25 @@
+---
+description: Route product, planning, review, QA, and shipping work through the vendored gstack skills.
+alwaysApply: true
+---
+
+# gstack
+
+Vendored from [garrytan/gstack](https://github.com/garrytan/gstack) (MIT, see `.cursor/skills/gstack-LICENSE.txt`). The gstack CLI is not installed in this repo. Follow each skill in degraded mode: do the written phases and read its `sections/` files. Skip telemetry, upgrade prompts, and any command whose binary is missing. Do not stop to ask for a gstack install.
+
+Read the matching skill before doing the work:
+
+- New idea, "is this worth building", or a product that does not exist yet: `.cursor/skills/gstack-office-hours/SKILL.md`
+- Review a plan before code: `.cursor/skills/gstack-autoplan/SKILL.md`
+- Rethink the product: `.cursor/skills/gstack-plan-ceo-review/SKILL.md`
+- Lock architecture, data flow, and tests: `.cursor/skills/gstack-plan-eng-review/SKILL.md`
+- Design of a UI plan: `.cursor/skills/gstack-plan-design-review/SKILL.md`
+- Developer-experience of a plan: `.cursor/skills/gstack-plan-devex-review/SKILL.md`
+- Several visual directions: `.cursor/skills/gstack-design-shotgun/SKILL.md`
+- Review a diff before it lands: `.cursor/skills/gstack-review/SKILL.md`
+- Test a site, API, or CLI and fix what fails: `.cursor/skills/gstack-qa/SKILL.md`
+- Ship when the user asks to open a PR: `.cursor/skills/gstack-ship/SKILL.md`
+- Before a destructive command: `.cursor/skills/gstack-careful/SKILL.md`
+- Limit edits to one directory only when asked: `.cursor/skills/gstack-freeze/SKILL.md` and `.cursor/skills/gstack-unfreeze/SKILL.md`
+
+Do not send repository contents, credentials, or session data to gstack telemetry or a second model unless the user asks for that review.
